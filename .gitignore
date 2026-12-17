@@ -1,0 +1,6 @@
+# prism-kit-smith/fast-parser
+.DS_Store
+*.local
+.vscode/
+tmp/
+build/
